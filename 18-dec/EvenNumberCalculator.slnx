@@ -1,0 +1,6 @@
+<Solution>
+  <Folder Name="/EvenNumberCalculator/">
+    <Project Path="EvenNumberCalculator/EvenNumberCalculatorApp.csproj" />
+  </Folder>
+  <Project Path="EvenNumberCalculatorTests/EvenNumberCalculatorTests.csproj" />
+</Solution>
